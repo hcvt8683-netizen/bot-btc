@@ -1,15 +1,15 @@
 {
- "checked_at": "2026-12-01T16:47:00Z",
+ "checked_at": "2026-12-02T22:11:22Z",
  "results": [
   {
    "source": "Coin Metrics",
    "result": "200 OK",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "source": "Alternative.me",
    "result": "200 OK",
-   "seconds": 0.3
+   "seconds": 0.1
   },
   {
    "source": "Binance api (spot)",
@@ -19,7 +19,7 @@
   {
    "source": "Binance data-api.binance.vision (spot)",
    "result": "200 OK",
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "source": "Binance fapi (funding, OI)",
@@ -29,7 +29,7 @@
   {
    "source": "Binance dapi (quarterly futures)",
    "result": "HTTP 451",
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "source": "Binance data.binance.vision (futures archive)",
@@ -39,17 +39,17 @@
   {
    "source": "CoinGecko",
    "result": "200 OK",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "source": "DefiLlama",
    "result": "200 OK",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "source": "FRED (CSV)",
    "result": "200 OK",
-   "seconds": 0.2
+   "seconds": 0.1
   }
  ]
 }
