@@ -12,9 +12,9 @@
 | Dải | Kỳ hạn | Số lần | Đúng hướng | Tỷ lệ gốc | p Holm | Kết luận |
 |---|---|---|---|---|---|---|
 | qua_ban_sau | 1 | 27 | 56% | 52% | 1.00 | ít dữ liệu |
-| qua_ban_sau | 2 | 16 | 56% | 53% | 1.00 | ít dữ liệu |
+| qua_ban_sau | 2 | 17 | 59% | 53% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 3 | 14 | 50% | 54% | 1.00 | ít dữ liệu |
-| qua_ban_sau | 4 | 11 | 45% | 54% | 1.00 | ít dữ liệu |
+| qua_ban_sau | 4 | 12 | 42% | 54% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 5 | 10 | 60% | 54% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 6 | 10 | 60% | 54% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 7 | 8 | 38% | 54% | 1.00 | ít dữ liệu |
@@ -27,11 +27,11 @@
 | qua_ban_sau | 120 | 6 | 67% | 60% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 150 | 5 | 80% | 61% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 180 | 4 | 75% | 64% | 1.00 | ít dữ liệu |
-| qua_ban | 1 | 133 | 54% | 52% | 1.00 | không hơn |
+| qua_ban | 1 | 134 | 54% | 52% | 1.00 | không hơn |
 | qua_ban | 2 | 80 | 57% | 53% | 1.00 | không hơn |
 | qua_ban | 3 | 64 | 52% | 54% | 1.00 | không hơn |
 | qua_ban | 4 | 54 | 56% | 54% | 1.00 | không hơn |
-| qua_ban | 5 | 49 | 59% | 54% | 1.00 | không hơn |
+| qua_ban | 5 | 50 | 58% | 54% | 1.00 | không hơn |
 | qua_ban | 6 | 44 | 61% | 54% | 1.00 | không hơn |
 | qua_ban | 7 | 41 | 54% | 54% | 1.00 | không hơn |
 | qua_ban | 14 | 30 | 47% | 55% | 1.00 | không hơn |
@@ -93,14 +93,14 @@
 | qua_ban_sau | 120 | 81 | 51% | 52% | 1.00 | không hơn |
 | qua_ban_sau | 168 | 75 | 49% | 53% | 1.00 | không hơn |
 | qua_ban | 1 | 2378 | 55% | 51% | 0.00 | có lợi thế |
-| qua_ban | 2 | 1500 | 55% | 51% | 0.08 | không hơn |
+| qua_ban | 2 | 1500 | 55% | 51% | 0.09 | không hơn |
 | qua_ban | 3 | 1184 | 55% | 51% | 0.25 | không hơn |
 | qua_ban | 4 | 1014 | 57% | 51% | 0.02 | có lợi thế |
 | qua_ban | 6 | 822 | 54% | 51% | 1.00 | không hơn |
 | qua_ban | 8 | 714 | 54% | 51% | 1.00 | không hơn |
 | qua_ban | 12 | 609 | 50% | 51% | 1.00 | không hơn |
 | qua_ban | 24 | 458 | 52% | 52% | 1.00 | không hơn |
-| qua_ban | 48 | 368 | 52% | 52% | 1.00 | không hơn |
+| qua_ban | 48 | 369 | 53% | 52% | 1.00 | không hơn |
 | qua_ban | 72 | 320 | 53% | 52% | 1.00 | không hơn |
 | qua_ban | 120 | 252 | 50% | 52% | 1.00 | không hơn |
 | qua_ban | 168 | 207 | 54% | 53% | 1.00 | không hơn |
