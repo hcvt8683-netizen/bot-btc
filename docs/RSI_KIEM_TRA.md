@@ -20,7 +20,7 @@
 | qua_ban_sau | 7 | 9 | 33% | 54% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 14 | 7 | 57% | 55% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 21 | 7 | 43% | 55% | 1.00 | ít dữ liệu |
-| qua_ban_sau | 28 | 6 | 50% | 57% | 1.00 | ít dữ liệu |
+| qua_ban_sau | 28 | 7 | 43% | 57% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 30 | 6 | 67% | 57% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 60 | 6 | 50% | 58% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 90 | 6 | 67% | 60% | 1.00 | ít dữ liệu |
@@ -31,13 +31,13 @@
 | qua_ban | 2 | 82 | 57% | 53% | 1.00 | không hơn |
 | qua_ban | 3 | 65 | 52% | 54% | 1.00 | không hơn |
 | qua_ban | 4 | 55 | 56% | 54% | 1.00 | không hơn |
-| qua_ban | 5 | 50 | 58% | 54% | 1.00 | không hơn |
-| qua_ban | 6 | 44 | 61% | 54% | 1.00 | không hơn |
+| qua_ban | 5 | 51 | 59% | 54% | 1.00 | không hơn |
+| qua_ban | 6 | 45 | 62% | 54% | 1.00 | không hơn |
 | qua_ban | 7 | 41 | 54% | 54% | 1.00 | không hơn |
 | qua_ban | 14 | 31 | 45% | 55% | 1.00 | không hơn |
 | qua_ban | 21 | 28 | 46% | 55% | 1.00 | ít dữ liệu |
 | qua_ban | 28 | 27 | 48% | 57% | 1.00 | ít dữ liệu |
-| qua_ban | 30 | 25 | 48% | 57% | 1.00 | ít dữ liệu |
+| qua_ban | 30 | 26 | 46% | 57% | 1.00 | ít dữ liệu |
 | qua_ban | 60 | 22 | 59% | 58% | 1.00 | ít dữ liệu |
 | qua_ban | 90 | 18 | 61% | 60% | 1.00 | ít dữ liệu |
 | qua_ban | 120 | 18 | 67% | 60% | 1.00 | ít dữ liệu |
@@ -106,14 +106,14 @@
 | qua_ban | 168 | 207 | 54% | 53% | 1.00 | không hơn |
 | qua_mua | 1 | 2835 | 54% | 49% | 0.00 | có lợi thế |
 | qua_mua | 2 | 1727 | 53% | 49% | 0.01 | có lợi thế |
-| qua_mua | 3 | 1348 | 53% | 49% | 0.33 | không hơn |
+| qua_mua | 3 | 1348 | 53% | 49% | 0.32 | không hơn |
 | qua_mua | 4 | 1123 | 52% | 49% | 1.00 | không hơn |
 | qua_mua | 6 | 919 | 51% | 49% | 1.00 | không hơn |
 | qua_mua | 8 | 788 | 53% | 49% | 1.00 | không hơn |
 | qua_mua | 12 | 647 | 50% | 49% | 1.00 | không hơn |
 | qua_mua | 24 | 483 | 48% | 48% | 1.00 | không hơn |
 | qua_mua | 48 | 397 | 51% | 48% | 1.00 | không hơn |
-| qua_mua | 72 | 350 | 52% | 48% | 1.00 | không hơn |
+| qua_mua | 72 | 351 | 52% | 48% | 1.00 | không hơn |
 | qua_mua | 120 | 257 | 53% | 48% | 1.00 | không hơn |
 | qua_mua | 168 | 220 | 49% | 47% | 1.00 | không hơn |
 | qua_mua_sau | 1 | 543 | 54% | 49% | 1.00 | không hơn |
