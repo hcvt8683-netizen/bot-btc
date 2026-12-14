@@ -33,7 +33,7 @@
 | qua_ban | 4 | 55 | 56% | 54% | 1.00 | không hơn |
 | qua_ban | 5 | 51 | 59% | 54% | 1.00 | không hơn |
 | qua_ban | 6 | 45 | 62% | 54% | 1.00 | không hơn |
-| qua_ban | 7 | 41 | 54% | 54% | 1.00 | không hơn |
+| qua_ban | 7 | 42 | 55% | 54% | 1.00 | không hơn |
 | qua_ban | 14 | 31 | 45% | 55% | 1.00 | không hơn |
 | qua_ban | 21 | 28 | 46% | 55% | 1.00 | ít dữ liệu |
 | qua_ban | 28 | 27 | 48% | 57% | 1.00 | ít dữ liệu |
