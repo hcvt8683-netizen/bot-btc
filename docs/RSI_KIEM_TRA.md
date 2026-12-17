@@ -27,8 +27,8 @@
 | qua_ban_sau | 120 | 6 | 67% | 60% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 150 | 5 | 80% | 61% | 1.00 | ít dữ liệu |
 | qua_ban_sau | 180 | 4 | 75% | 64% | 1.00 | ít dữ liệu |
-| qua_ban | 1 | 137 | 54% | 52% | 1.00 | không hơn |
-| qua_ban | 2 | 82 | 57% | 53% | 1.00 | không hơn |
+| qua_ban | 1 | 138 | 54% | 52% | 1.00 | không hơn |
+| qua_ban | 2 | 83 | 57% | 53% | 1.00 | không hơn |
 | qua_ban | 3 | 65 | 52% | 54% | 1.00 | không hơn |
 | qua_ban | 4 | 55 | 56% | 54% | 1.00 | không hơn |
 | qua_ban | 5 | 51 | 59% | 54% | 1.00 | không hơn |
