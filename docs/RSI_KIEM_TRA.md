@@ -32,7 +32,7 @@
 | qua_ban | 3 | 66 | 52% | 54% | 1.00 | không hơn |
 | qua_ban | 4 | 56 | 57% | 54% | 1.00 | không hơn |
 | qua_ban | 5 | 52 | 60% | 54% | 1.00 | không hơn |
-| qua_ban | 6 | 45 | 62% | 54% | 1.00 | không hơn |
+| qua_ban | 6 | 46 | 63% | 54% | 1.00 | không hơn |
 | qua_ban | 7 | 42 | 55% | 54% | 1.00 | không hơn |
 | qua_ban | 14 | 31 | 45% | 55% | 1.00 | không hơn |
 | qua_ban | 21 | 28 | 46% | 55% | 1.00 | ít dữ liệu |
@@ -102,15 +102,15 @@
 | qua_ban | 24 | 460 | 52% | 52% | 1.00 | không hơn |
 | qua_ban | 48 | 370 | 52% | 52% | 1.00 | không hơn |
 | qua_ban | 72 | 321 | 54% | 52% | 1.00 | không hơn |
-| qua_ban | 120 | 253 | 50% | 52% | 1.00 | không hơn |
+| qua_ban | 120 | 254 | 50% | 52% | 1.00 | không hơn |
 | qua_ban | 168 | 207 | 54% | 52% | 1.00 | không hơn |
-| qua_mua | 1 | 2835 | 54% | 49% | 0.00 | có lợi thế |
-| qua_mua | 2 | 1727 | 53% | 49% | 0.01 | có lợi thế |
-| qua_mua | 3 | 1348 | 53% | 49% | 0.33 | không hơn |
-| qua_mua | 4 | 1123 | 52% | 49% | 1.00 | không hơn |
-| qua_mua | 6 | 919 | 51% | 49% | 1.00 | không hơn |
-| qua_mua | 8 | 788 | 53% | 49% | 1.00 | không hơn |
-| qua_mua | 12 | 647 | 50% | 49% | 1.00 | không hơn |
+| qua_mua | 1 | 2837 | 54% | 49% | 0.00 | có lợi thế |
+| qua_mua | 2 | 1729 | 53% | 49% | 0.01 | có lợi thế |
+| qua_mua | 3 | 1350 | 53% | 49% | 0.28 | không hơn |
+| qua_mua | 4 | 1125 | 52% | 49% | 1.00 | không hơn |
+| qua_mua | 6 | 921 | 51% | 49% | 1.00 | không hơn |
+| qua_mua | 8 | 789 | 52% | 49% | 1.00 | không hơn |
+| qua_mua | 12 | 648 | 50% | 49% | 1.00 | không hơn |
 | qua_mua | 24 | 483 | 48% | 48% | 1.00 | không hơn |
 | qua_mua | 48 | 397 | 51% | 48% | 1.00 | không hơn |
 | qua_mua | 72 | 351 | 52% | 48% | 1.00 | không hơn |

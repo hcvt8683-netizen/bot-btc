@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-20T05:46:06Z",
+ "checked_at": "2026-12-21T06:33:37Z",
  "results": [
   {
    "source": "Coin Metrics",
    "result": "200 OK",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "Alternative.me",
@@ -14,7 +14,7 @@
   {
    "source": "Binance api (spot)",
    "result": "HTTP 451",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "source": "Binance data-api.binance.vision (spot)",
@@ -48,8 +48,8 @@
   },
   {
    "source": "FRED (CSV)",
-   "result": "HTTP 403",
-   "seconds": 8.2
+   "result": "200 OK",
+   "seconds": 9.1
   }
  ]
 }
