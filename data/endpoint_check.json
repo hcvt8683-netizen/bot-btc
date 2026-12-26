@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T07:10:00Z",
+ "checked_at": "2026-12-26T06:50:42Z",
  "results": [
   {
    "source": "Coin Metrics",
@@ -34,7 +34,7 @@
   {
    "source": "Binance data.binance.vision (futures archive)",
    "result": "200 OK",
-   "seconds": 0.5
+   "seconds": 0.2
   },
   {
    "source": "CoinGecko",
@@ -49,7 +49,7 @@
   {
    "source": "FRED (CSV)",
    "result": "200 OK",
-   "seconds": 0.2
+   "seconds": 0.1
   }
  ]
 }

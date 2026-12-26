@@ -80,7 +80,7 @@
 
 | Dải | Kỳ hạn | Số lần | Đúng hướng | Tỷ lệ gốc | p Holm | Kết luận |
 |---|---|---|---|---|---|---|
-| qua_ban_sau | 1 | 318 | 59% | 51% | 0.20 | không hơn |
+| qua_ban_sau | 1 | 318 | 59% | 51% | 0.21 | không hơn |
 | qua_ban_sau | 2 | 209 | 58% | 51% | 1.00 | không hơn |
 | qua_ban_sau | 3 | 178 | 58% | 51% | 1.00 | không hơn |
 | qua_ban_sau | 4 | 154 | 60% | 51% | 1.00 | không hơn |
@@ -104,24 +104,24 @@
 | qua_ban | 72 | 321 | 54% | 52% | 1.00 | không hơn |
 | qua_ban | 120 | 254 | 50% | 52% | 1.00 | không hơn |
 | qua_ban | 168 | 208 | 54% | 52% | 1.00 | không hơn |
-| qua_mua | 1 | 2839 | 54% | 49% | 0.00 | có lợi thế |
-| qua_mua | 2 | 1730 | 54% | 49% | 0.01 | có lợi thế |
-| qua_mua | 3 | 1351 | 53% | 49% | 0.26 | không hơn |
-| qua_mua | 4 | 1126 | 52% | 49% | 1.00 | không hơn |
-| qua_mua | 6 | 922 | 51% | 49% | 1.00 | không hơn |
-| qua_mua | 8 | 790 | 53% | 49% | 1.00 | không hơn |
-| qua_mua | 12 | 649 | 50% | 49% | 1.00 | không hơn |
+| qua_mua | 1 | 2845 | 53% | 49% | 0.00 | có lợi thế |
+| qua_mua | 2 | 1734 | 53% | 49% | 0.01 | có lợi thế |
+| qua_mua | 3 | 1354 | 53% | 49% | 0.28 | không hơn |
+| qua_mua | 4 | 1129 | 52% | 49% | 1.00 | không hơn |
+| qua_mua | 6 | 924 | 51% | 49% | 1.00 | không hơn |
+| qua_mua | 8 | 791 | 52% | 49% | 1.00 | không hơn |
+| qua_mua | 12 | 650 | 50% | 49% | 1.00 | không hơn |
 | qua_mua | 24 | 485 | 48% | 48% | 1.00 | không hơn |
-| qua_mua | 48 | 398 | 51% | 48% | 1.00 | không hơn |
+| qua_mua | 48 | 399 | 51% | 48% | 1.00 | không hơn |
 | qua_mua | 72 | 352 | 52% | 48% | 1.00 | không hơn |
-| qua_mua | 120 | 258 | 53% | 48% | 1.00 | không hơn |
+| qua_mua | 120 | 259 | 53% | 48% | 1.00 | không hơn |
 | qua_mua | 168 | 221 | 49% | 48% | 1.00 | không hơn |
-| qua_mua_sau | 1 | 543 | 54% | 49% | 1.00 | không hơn |
-| qua_mua_sau | 2 | 336 | 51% | 49% | 1.00 | không hơn |
-| qua_mua_sau | 3 | 267 | 52% | 49% | 1.00 | không hơn |
-| qua_mua_sau | 4 | 230 | 49% | 49% | 1.00 | không hơn |
-| qua_mua_sau | 6 | 190 | 44% | 49% | 1.00 | không hơn |
-| qua_mua_sau | 8 | 169 | 46% | 49% | 1.00 | không hơn |
+| qua_mua_sau | 1 | 546 | 54% | 49% | 1.00 | không hơn |
+| qua_mua_sau | 2 | 338 | 51% | 49% | 1.00 | không hơn |
+| qua_mua_sau | 3 | 268 | 51% | 49% | 1.00 | không hơn |
+| qua_mua_sau | 4 | 231 | 49% | 49% | 1.00 | không hơn |
+| qua_mua_sau | 6 | 191 | 45% | 49% | 1.00 | không hơn |
+| qua_mua_sau | 8 | 170 | 46% | 49% | 1.00 | không hơn |
 | qua_mua_sau | 12 | 147 | 44% | 49% | 1.00 | không hơn |
 | qua_mua_sau | 24 | 124 | 44% | 48% | 1.00 | không hơn |
 | qua_mua_sau | 48 | 111 | 46% | 48% | 1.00 | không hơn |
