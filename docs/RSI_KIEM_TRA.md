@@ -92,13 +92,13 @@
 | qua_ban_sau | 72 | 90 | 56% | 52% | 1.00 | không hơn |
 | qua_ban_sau | 120 | 83 | 51% | 52% | 1.00 | không hơn |
 | qua_ban_sau | 168 | 77 | 49% | 53% | 1.00 | không hơn |
-| qua_ban | 1 | 2387 | 55% | 51% | 0.00 | có lợi thế |
-| qua_ban | 2 | 1506 | 55% | 51% | 0.09 | không hơn |
-| qua_ban | 3 | 1188 | 55% | 51% | 0.22 | không hơn |
-| qua_ban | 4 | 1018 | 56% | 51% | 0.02 | có lợi thế |
-| qua_ban | 6 | 825 | 54% | 51% | 1.00 | không hơn |
-| qua_ban | 8 | 717 | 55% | 51% | 1.00 | không hơn |
-| qua_ban | 12 | 611 | 50% | 51% | 1.00 | không hơn |
+| qua_ban | 1 | 2392 | 55% | 51% | 0.00 | có lợi thế |
+| qua_ban | 2 | 1509 | 55% | 51% | 0.10 | không hơn |
+| qua_ban | 3 | 1190 | 55% | 51% | 0.27 | không hơn |
+| qua_ban | 4 | 1020 | 56% | 51% | 0.03 | có lợi thế |
+| qua_ban | 6 | 826 | 54% | 51% | 1.00 | không hơn |
+| qua_ban | 8 | 718 | 54% | 51% | 1.00 | không hơn |
+| qua_ban | 12 | 612 | 50% | 51% | 1.00 | không hơn |
 | qua_ban | 24 | 460 | 52% | 52% | 1.00 | không hơn |
 | qua_ban | 48 | 370 | 52% | 52% | 1.00 | không hơn |
 | qua_ban | 72 | 321 | 54% | 52% | 1.00 | không hơn |
