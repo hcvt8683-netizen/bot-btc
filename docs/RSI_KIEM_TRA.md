@@ -94,24 +94,24 @@
 | qua_ban_sau | 168 | 77 | 49% | 53% | 1.00 | không hơn |
 | qua_ban | 1 | 2392 | 55% | 51% | 0.00 | có lợi thế |
 | qua_ban | 2 | 1509 | 55% | 51% | 0.10 | không hơn |
-| qua_ban | 3 | 1190 | 55% | 51% | 0.26 | không hơn |
+| qua_ban | 3 | 1190 | 55% | 51% | 0.27 | không hơn |
 | qua_ban | 4 | 1020 | 56% | 51% | 0.03 | có lợi thế |
 | qua_ban | 6 | 826 | 54% | 51% | 1.00 | không hơn |
 | qua_ban | 8 | 718 | 54% | 51% | 1.00 | không hơn |
 | qua_ban | 12 | 612 | 50% | 51% | 1.00 | không hơn |
 | qua_ban | 24 | 461 | 52% | 52% | 1.00 | không hơn |
 | qua_ban | 48 | 371 | 52% | 52% | 1.00 | không hơn |
-| qua_ban | 72 | 321 | 54% | 52% | 1.00 | không hơn |
+| qua_ban | 72 | 322 | 54% | 52% | 1.00 | không hơn |
 | qua_ban | 120 | 254 | 50% | 52% | 1.00 | không hơn |
 | qua_ban | 168 | 208 | 54% | 53% | 1.00 | không hơn |
-| qua_mua | 1 | 2850 | 54% | 49% | 0.00 | có lợi thế |
-| qua_mua | 2 | 1737 | 53% | 49% | 0.01 | có lợi thế |
-| qua_mua | 3 | 1356 | 53% | 49% | 0.27 | không hơn |
-| qua_mua | 4 | 1131 | 52% | 49% | 1.00 | không hơn |
-| qua_mua | 6 | 925 | 51% | 49% | 1.00 | không hơn |
-| qua_mua | 8 | 793 | 53% | 49% | 1.00 | không hơn |
-| qua_mua | 12 | 651 | 50% | 49% | 1.00 | không hơn |
-| qua_mua | 24 | 487 | 48% | 48% | 1.00 | không hơn |
+| qua_mua | 1 | 2858 | 53% | 49% | 0.00 | có lợi thế |
+| qua_mua | 2 | 1742 | 53% | 49% | 0.01 | có lợi thế |
+| qua_mua | 3 | 1359 | 53% | 49% | 0.30 | không hơn |
+| qua_mua | 4 | 1134 | 52% | 49% | 1.00 | không hơn |
+| qua_mua | 6 | 927 | 51% | 49% | 1.00 | không hơn |
+| qua_mua | 8 | 795 | 53% | 49% | 1.00 | không hơn |
+| qua_mua | 12 | 652 | 50% | 49% | 1.00 | không hơn |
+| qua_mua | 24 | 488 | 48% | 48% | 1.00 | không hơn |
 | qua_mua | 48 | 400 | 51% | 48% | 1.00 | không hơn |
 | qua_mua | 72 | 353 | 52% | 48% | 1.00 | không hơn |
 | qua_mua | 120 | 260 | 52% | 48% | 1.00 | không hơn |
@@ -127,6 +127,6 @@
 | qua_mua_sau | 48 | 112 | 46% | 48% | 1.00 | không hơn |
 | qua_mua_sau | 72 | 108 | 46% | 48% | 1.00 | không hơn |
 | qua_mua_sau | 120 | 98 | 46% | 48% | 1.00 | không hơn |
-| qua_mua_sau | 168 | 89 | 43% | 47% | 1.00 | không hơn |
+| qua_mua_sau | 168 | 90 | 42% | 47% | 1.00 | không hơn |
 
 Kết quả không có lợi thế chỉ ghi ở đây; trang chỉ hiện giá trị RSI kèm ghi chú trung thực, không đổi kết luận.
